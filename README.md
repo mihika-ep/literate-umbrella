@@ -275,8 +275,4 @@ For development work, see individual component READMEs:
 - [Server README](./server/README.md)
 
 ## 🤝 Contributing
-Contributions are warmly welcomed! ✨
-
-To contribute to a public exercise, please refer to our contribution guidelines [here](https://github.com/ps-copilot-sandbox/.github/blob/main/.github/CONTRIBUTING.md).
-
-To create a net new exercise, please use [this repository template](https://github.com/ps-copilot-sandbox/copilot-exercise-template).
+Contributions are not welcomed! 🙅‍♀️
